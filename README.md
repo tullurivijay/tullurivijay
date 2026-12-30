@@ -11,4 +11,4 @@ I am currently working as a Principal Software Engineer - Data & AI. I am also a
 - ⚡ Fun fact: I am currently reading a book (How to fail atmost everything but still win BIG)
 - What I believe : One of the great challenges of this world is knowing enough about a subject to think you are right but not enough of the subject to know you are wrong. -  Neil DeGrasse Tyson
 
-[LinkedIn](https://www.linkedin.com/in/vijaytullu/) 
+[LinkedIn](https://www.linkedin.com/in/vijaytull/) 
