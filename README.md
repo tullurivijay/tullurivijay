@@ -6,7 +6,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vijaytulluri-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/vijaytulluri/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-vijaytulluri.com-8B5CF6?style=flat-square)](https://vijaytulluri.com)
 [![Schedule](https://img.shields.io/badge/Consult-15min%20Calendly-006BFF?style=flat-square)](https://calendly.com/tulluri-vijay/15min)
-[![Email](https://img.shields.io/badge/Email-Tulluri.Vijay%40gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:Tulluri.Vijay@gmail.com)
 
 ---
 
